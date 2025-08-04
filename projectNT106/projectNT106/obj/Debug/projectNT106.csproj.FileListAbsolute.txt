@@ -1,0 +1,12 @@
+D:\co ca ngua\projectNT106\projectNT106\bin\Debug\projectNT106.exe.config
+D:\co ca ngua\projectNT106\projectNT106\bin\Debug\projectNT106.exe
+D:\co ca ngua\projectNT106\projectNT106\bin\Debug\projectNT106.pdb
+D:\co ca ngua\projectNT106\projectNT106\obj\Debug\projectNT106.csproj.AssemblyReference.cache
+D:\co ca ngua\projectNT106\projectNT106\obj\Debug\projectNT106.csproj.SuggestedBindingRedirects.cache
+D:\co ca ngua\projectNT106\projectNT106\obj\Debug\projectNT106.Form1.resources
+D:\co ca ngua\projectNT106\projectNT106\obj\Debug\projectNT106.Properties.Resources.resources
+D:\co ca ngua\projectNT106\projectNT106\obj\Debug\projectNT106.csproj.GenerateResource.cache
+D:\co ca ngua\projectNT106\projectNT106\obj\Debug\projectNT106.csproj.CoreCompileInputs.cache
+D:\co ca ngua\projectNT106\projectNT106\obj\Debug\projectNT106.exe
+D:\co ca ngua\projectNT106\projectNT106\obj\Debug\projectNT106.pdb
+D:\co ca ngua\projectNT106\projectNT106\obj\Debug\projectNT106.frmLogin.resources

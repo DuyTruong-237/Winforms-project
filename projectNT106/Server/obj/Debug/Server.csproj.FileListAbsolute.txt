@@ -1,0 +1,11 @@
+D:\co ca ngua\projectNT106\Server\bin\Debug\Server.exe.config
+D:\co ca ngua\projectNT106\Server\bin\Debug\Server.exe
+D:\co ca ngua\projectNT106\Server\bin\Debug\Server.pdb
+D:\co ca ngua\projectNT106\Server\obj\Debug\Server.csproj.AssemblyReference.cache
+D:\co ca ngua\projectNT106\Server\obj\Debug\Server.csproj.SuggestedBindingRedirects.cache
+D:\co ca ngua\projectNT106\Server\obj\Debug\Server.Form1.resources
+D:\co ca ngua\projectNT106\Server\obj\Debug\Server.Properties.Resources.resources
+D:\co ca ngua\projectNT106\Server\obj\Debug\Server.csproj.GenerateResource.cache
+D:\co ca ngua\projectNT106\Server\obj\Debug\Server.csproj.CoreCompileInputs.cache
+D:\co ca ngua\projectNT106\Server\obj\Debug\Server.exe
+D:\co ca ngua\projectNT106\Server\obj\Debug\Server.pdb
